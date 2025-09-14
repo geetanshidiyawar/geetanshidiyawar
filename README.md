@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi there 👋 I'm Geetanshi Diyawar
 
-<!--
-**geetanshidiyawar/geetanshidiyawar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Aspiring AI & Machine Learning Engineer**  
+💻 AIML student with a foundation in **Python**, **Generative AI concepts**, **IT fundamentals**, and **Machine Learning basics**.  
+🚀 Passionate about exploring how intelligent systems can solve real-world problems.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills & Technologies
+- **Languages:** Python (Beginner–Intermediate)
+- **AI/ML:** Machine Learning basics, Generative AI concepts
+- **IT Fundamentals:** Networking, Databases, Operating Systems basics
+- **Tools:** Git, GitHub, Jupyter Notebook, VS Code
+
+---
+
+## 📌 Current Focus
+- Strengthening Python programming skills
+- Building small AI/ML projects to apply theoretical knowledge
+- Learning about prompt engineering and LLM applications
+
+---
+
+## 📫 Connect With Me
+- **LinkedIn:** [Your LinkedIn URL]
+- **Email:** geetanshidiyawar031@gmail.com
+
+---
+
+> _"The best way to predict the future is to create it."_ – Abraham Lincoln
+
